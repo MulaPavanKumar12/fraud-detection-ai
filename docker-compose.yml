@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      SAVED_MODEL_DIR: /ml/saved_model
+    volumes:
+      # Mount the trained model (produced by `python ml/train.py` on the host)
+      # into the container at the path SAVED_MODEL_DIR points to.
+      - ./ml/saved_model:/ml/saved_model:ro
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    ports:
+      - "4173:4173"
+    depends_on:
+      - backend
