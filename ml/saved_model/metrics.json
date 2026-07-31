@@ -1,0 +1,49 @@
+{
+  "precision": 0.0802,
+  "recall": 0.8632,
+  "f1_score": 0.1467,
+  "roc_auc": 0.9666,
+  "confusion_matrix": [
+    [
+      55710,
+      941
+    ],
+    [
+      13,
+      82
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "Legitimate (0)",
+    "Fraud (1)"
+  ],
+  "test_set_size": 56746,
+  "fraud_count_test": 95,
+  "classification_report": {
+    "0": {
+      "precision": 0.9997667031566857,
+      "recall": 0.9833895253393585,
+      "f1-score": 0.9915104917507609,
+      "support": 56651.0
+    },
+    "1": {
+      "precision": 0.0801564027370479,
+      "recall": 0.8631578947368421,
+      "f1-score": 0.14669051878354203,
+      "support": 95.0
+    },
+    "accuracy": 0.9831882423430727,
+    "macro avg": {
+      "precision": 0.5399615529468668,
+      "recall": 0.9232737100381003,
+      "f1-score": 0.5691005052671515,
+      "support": 56746.0
+    },
+    "weighted avg": {
+      "precision": 0.9982271588973571,
+      "recall": 0.9831882423430727,
+      "f1-score": 0.9900961559838013,
+      "support": 56746.0
+    }
+  }
+}
